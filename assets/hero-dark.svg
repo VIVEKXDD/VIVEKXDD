@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-label="Vivek Dhotre - Building Data-Driven Solutions">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EE4C2C" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="chartFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0" />
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.8" />
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font: 800 36px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #f8fafc; letter-spacing: 1px; }
+    .subtitle { font: 600 16px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #f97316; letter-spacing: 0.4px; }
+    .meta { font: 500 12.5px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #94a3b8; }
+    .pill-text { font: 600 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #e2e8f0; }
+    .kpi-label { font: 600 10px 'JetBrains Mono', Consolas, monospace; fill: #64748b; letter-spacing: 0.8px; }
+    .kpi-val { font: 700 14px 'JetBrains Mono', Consolas, monospace; fill: #38bdf8; }
+    .pulse { animation: pulseAnim 2.2s ease-in-out infinite; transform-origin: center; }
+    .dash { stroke-dasharray: 280; stroke-dashoffset: 280; animation: drawLine 2.4s ease-out forwards; }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes drawLine {
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="856" height="216" rx="16" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="2" y="2" width="856" height="216" rx="16" fill="url(#grid)" opacity="0.55" />
+  <rect x="2" y="2" width="856" height="4" rx="2" fill="url(#accentLine)" />
+
+  <!-- Live Status Chip -->
+  <rect x="34" y="26" width="232" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1" />
+  <circle cx="49" cy="38" r="4" fill="#10b981" class="pulse" />
+  <text x="61" y="42" class="meta">BUILDING DATA-DRIVEN SOLUTIONS</text>
+
+  <!-- Main Heading -->
+  <text x="34" y="92" class="title">VIVEK DHOTRE</text>
+  <text x="34" y="120" class="subtitle">Technology  •  Finance  •  Risk Analytics</text>
+
+  <!-- Pillar Pills -->
+  <g transform="translate(34, 144)">
+    <rect x="0" y="0" width="128" height="28" rx="7" fill="#172033" stroke="#334155" />
+    <text x="14" y="18" class="pill-text">Python / SQL / Java</text>
+
+    <rect x="138" y="0" width="134" height="28" rx="7" fill="#172033" stroke="#334155" />
+    <text x="152" y="18" class="pill-text">ML &amp; Risk Engines</text>
+
+    <rect x="282" y="0" width="154" height="28" rx="7" fill="#172033" stroke="#334155" />
+    <text x="296" y="18" class="pill-text">Google PM Certified</text>
+  </g>
+
+  <!-- Right-side Risk / Telemetry Card -->
+  <rect x="556" y="28" width="270" height="164" rx="12" fill="#0d1424" stroke="#1e293b" stroke-width="1.2" />
+  <text x="574" y="50" class="kpi-label">SIGNAL MATRIX // VIVEKXDD</text>
+  <line x1="574" y1="58" x2="808" y2="58" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Sparkline Chart -->
+  <path d="M 576 128 L 610 118 L 642 122 L 675 96 L 708 103 L 742 78 L 774 84 L 806 66 L 806 142 L 576 142 Z" fill="url(#chartFill)" />
+  <path d="M 576 128 L 610 118 L 642 122 L 675 96 L 708 103 L 742 78 L 774 84 L 806 66" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="dash" />
+  <circle cx="675" cy="96" r="3.5" fill="#F59E0B" />
+  <circle cx="742" cy="78" r="3.5" fill="#EE4C2C" />
+  <circle cx="806" cy="66" r="4" fill="#10B981" class="pulse" />
+
+  <!-- Mini KPIs -->
+  <text x="574" y="162" class="kpi-label">CODE</text>
+  <text x="574" y="178" class="kpi-val">ML / API</text>
+
+  <text x="664" y="162" class="kpi-label">NUMBERS</text>
+  <text x="664" y="178" class="kpi-val">KPI / FIN</text>
+
+  <text x="756" y="162" class="kpi-label">EXECUTION</text>
+  <text x="756" y="178" class="kpi-val">RISK OPS</text>
+</svg>

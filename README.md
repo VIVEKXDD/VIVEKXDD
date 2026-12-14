@@ -9,11 +9,11 @@
 
 <!-- Quick Connect & Profile Telemetry Bar -->
 <p align="center">
-  <a href="#-top-repositories">
-    <img src="https://img.shields.io/badge/Top_Repositories-Featured-EE4C2C?style=for-the-badge&logo=github&logoColor=white" alt="Top Repositories" />
+  <a href="#shipped-systems">
+    <img src="https://img.shields.io/badge/02_Shipped_Systems-3_Engines-EE4C2C?style=for-the-badge&logo=github&logoColor=white" alt="Shipped Systems" />
   </a>
   <a href="https://github.com/VIVEKXDD/VIVEKXDD/issues/new?title=Guestbook%3A+Hello+Vivek!&body=Leave+your+message+here!">
-    <img src="https://img.shields.io/badge/Sign_Guestbook-Interactive-10B981?style=for-the-badge&logo=githubactions&logoColor=white" alt="Sign Guestbook" />
+    <img src="https://img.shields.io/badge/05_Ledger-Sign_In-10B981?style=for-the-badge&logo=githubactions&logoColor=white" alt="Sign the Ledger" />
   </a>
   <a href="https://www.linkedin.com/in/vivek-dhotre">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -35,7 +35,7 @@ My background combines computer engineering (**Python, SQL, Java**) with **finan
 
 ---
 
-## Neofetch & Interactive CLI
+## 01 // Operator Profile
 
 <p align="center">
   <picture>
@@ -46,7 +46,7 @@ My background combines computer engineering (**Python, SQL, Java**) with **finan
 </p>
 
 <details>
-<summary><code>vivek@risk-ops:~$ ls -la ./interactive-terminal</code></summary>
+<summary><code>vivek@risk-desk:~$ inspect --operator</code></summary>
 
 <br />
 
@@ -81,7 +81,9 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
 
 ---
 
-## 🚀 Top Repositories
+<a id="shipped-systems"></a>
+
+## 02 // Shipped Systems
 
 <table>
   <tr>
@@ -129,14 +131,14 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
 
 ---
 
-## 🛠️ Tech Stack & Toolkit
+## 03 // Execution Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,ts,fastapi,nextjs,react,tailwind,aws,postgres,mysql,mongodb,supabase,docker,git&perline=7" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=py,java,ts,fastapi,nextjs,react,tailwind,aws,postgres,mysql,mongodb,supabase,docker,git&perline=7" alt="Execution Stack Icons" />
 </p>
 
 <details>
-<summary><strong>Categorized Stack</strong></summary>
+<summary><strong>Domain Matrix</strong></summary>
 
 | Domain | Tools &amp; Capabilities |
 | :--- | :--- |
@@ -149,7 +151,7 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
 
 ---
 
-## 📊 Live Coding & Telemetry (Bento Grid)
+## 04 // Operating Cadence
 
 <table>
   <tr>
@@ -170,14 +172,10 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
   </tr>
 </table>
 
-### ⚡ Recent GitHub Activity
+### Commit Log
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
-
----
-
-## 🌱 Living Contribution Visuals
 
 <!-- Auto-generated daily via .github/workflows/snake.yml -->
 <p align="center">
@@ -190,11 +188,11 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
 
 ---
 
-## ✍️ Visitor Guestbook
+## 05 // Sign-In Ledger
 
 <p align="center">
   <a href="https://github.com/VIVEKXDD/VIVEKXDD/issues/new?title=Guestbook%3A+Hello+Vivek!&body=Leave+your+message+here!">
-    <img src="https://img.shields.io/badge/✍️_Sign_My_Guestbook-Open_Issue-EE4C2C?style=for-the-badge" alt="Sign My Guestbook" />
+    <img src="https://img.shields.io/badge/Sign_the_Ledger-Open_Entry-EE4C2C?style=for-the-badge" alt="Sign the Ledger" />
   </a>
 </p>
 

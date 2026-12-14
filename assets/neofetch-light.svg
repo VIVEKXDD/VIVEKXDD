@@ -24,11 +24,11 @@
   <circle cx="24" cy="19" r="5.5" fill="#ff5f56" />
   <circle cx="42" cy="19" r="5.5" fill="#ffbd2e" />
   <circle cx="60" cy="19" r="5.5" fill="#27c93f" />
-  <text x="330" y="23" class="win-title">vivek@analytics-node: ~/VIVEKXDD</text>
+  <text x="330" y="23" class="win-title">vivek@risk-desk: ~/VIVEKXDD</text>
 
   <!-- Prompt -->
   <text x="26" y="62" class="cmd">
-    <tspan fill="#059669">vivek@risk-ops</tspan><tspan fill="#64748b">:</tspan><tspan fill="#0284c7">~</tspan><tspan fill="#64748b">$</tspan> neofetch --profile
+    <tspan fill="#059669">vivek@risk-desk</tspan><tspan fill="#64748b">:</tspan><tspan fill="#0284c7">~</tspan><tspan fill="#64748b">$</tspan> inspect --operator
   </text>
 
   <!-- Left Monogram Block -->

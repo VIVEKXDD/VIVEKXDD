@@ -15,7 +15,6 @@
   <a href="https://github.com/VIVEKXDD/VIVEKXDD/issues/new?title=Guestbook%3A+Hello+Vivek!&body=Leave+your+message+here!">
     <img src="https://img.shields.io/badge/Sign_Guestbook-Interactive-10B981?style=for-the-badge&logo=githubactions&logoColor=white" alt="Sign Guestbook" />
   </a>
-  <!-- Replace the LinkedIn & Email links below with your actual handles -->
   <a href="https://www.linkedin.com/in/vivek-dhotre">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -33,23 +32,6 @@ I work at the intersection of **Technology, Finance, and Risk Analytics** — us
 
 My background combines computer engineering (**Python, SQL, Java**) with **financial modeling, KPI and root-cause analysis, business process analysis, and project execution** (**Google Project Management Professional Certified**). I use this combination to move between three things people usually treat as separate: **writing the code, reading the numbers, and understanding the business or risk implications behind them**.
 
-<!-- Bento Grid: 3-Pillar Operating Model -->
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>1. Writing the Code</h4>
-      Production ML classifiers, FastAPI microservices, Streamlit BI platforms, and LangGraph multi-agent workflows with strict guardrails.
-    </td>
-    <td width="33%" valign="top">
-      <h4>2. Reading the Numbers</h4>
-      KPI architecture, financial modeling, root-cause diagnostics, statistical validation (PR-AUC / ROC-AUC), and capacity-constrained optimization.
-    </td>
-    <td width="33%" valign="top">
-      <h4>3. Business &amp; Risk Impact</h4>
-      Translating underwriting policies, fraud/RTO trade-offs, and payment failure interventions into measurable operational ROI.
-    </td>
-  </tr>
-</table>
 
 ---
 
@@ -64,7 +46,7 @@ My background combines computer engineering (**Python, SQL, Java**) with **finan
 </p>
 
 <details>
-<summary><code>vivek@risk-ops:~$ ls -la ./interactive-terminal</code> — Click to expand CLI views</summary>
+<summary><code>vivek@risk-ops:~$ ls -la ./interactive-terminal</code></summary>
 
 <br />
 
@@ -100,8 +82,6 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
 ---
 
 ## 🚀 Top Repositories
-
-> Click any repository title below to explore the codebase, architecture, and documentation.
 
 <table>
   <tr>
@@ -156,7 +136,7 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
 </p>
 
 <details>
-<summary>View categorized engineering, analytics, and risk stack</summary>
+<summary><strong>Categorized Stack</strong></summary>
 
 | Domain | Tools &amp; Capabilities |
 | :--- | :--- |
@@ -173,23 +153,14 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
 
 <table>
   <tr>
-    <td width="52%" align="center" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=VIVEKXDD&theme=tokyonight&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=VIVEKXDD&theme=default&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" />
-        <img src="https://github-readme-stats.vercel.app/api?username=VIVEKXDD&theme=tokyonight&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="Vivek's GitHub Stats" />
-      </picture>
-    </td>
-    <td width="48%" align="center" valign="middle">
+    <td width="46%" align="center" valign="middle">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=VIVEKXDD&theme=tokyonight&hide_border=true&layout=compact&langs_count=6" />
         <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=VIVEKXDD&theme=default&hide_border=true&layout=compact&langs_count=6" />
         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VIVEKXDD&theme=tokyonight&hide_border=true&layout=compact&langs_count=6" alt="Vivek's Top Languages" />
       </picture>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
+    <td width="54%" align="center" valign="middle">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=VIVEKXDD&theme=tokyonight&hide_border=true" />
         <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=VIVEKXDD&theme=default&hide_border=true" />
@@ -199,14 +170,10 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
   </tr>
 </table>
 
-<details open>
-<summary><strong>⚡ Recent GitHub Activity</strong> <em>(Auto-updated via GitHub Actions)</em></summary>
+### ⚡ Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- Activity feed will populate automatically after running the `Update Recent Activity` GitHub Action.
 <!--END_SECTION:activity-->
-
-</details>
 
 ---
 
@@ -221,25 +188,9 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
   </picture>
 </p>
 
-<!-- Auto-generated daily via .github/workflows/profile-3d.yml -->
-<details>
-<summary><strong>🏙️ 3D Isometric Contribution City</strong> <em>(Click to view)</em></summary>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Isometric Contribution Graph" width="100%" />
-  </picture>
-</p>
-
-</details>
-
 ---
 
 ## ✍️ Visitor Guestbook
-
-> Dropping by? Leave a quick note below — a GitHub Action automatically adds your handle and message to this wall.
 
 <p align="center">
   <a href="https://github.com/VIVEKXDD/VIVEKXDD/issues/new?title=Guestbook%3A+Hello+Vivek!&body=Leave+your+message+here!">

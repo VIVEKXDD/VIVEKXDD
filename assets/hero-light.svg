@@ -1,87 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-label="Vivek Dhotre - Building Data-Driven Solutions">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" role="img" aria-label="Vivek Dhotre — Technology, Finance, and Risk Analytics">
   <defs>
-    <linearGradient id="bgGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="60%" stop-color="#f8fafc" />
-      <stop offset="100%" stop-color="#f1f5f9" />
-    </linearGradient>
-    <linearGradient id="accentLineLight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EE4C2C" />
-      <stop offset="50%" stop-color="#F59E0B" />
-      <stop offset="100%" stop-color="#0284C7" />
-    </linearGradient>
-    <linearGradient id="chartFillLight" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.0" />
-    </linearGradient>
-    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e2e8f0" stroke-width="0.8" />
+    <pattern id="subtleDots-light" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#e2e8f0" />
     </pattern>
   </defs>
 
   <style>
-    .title { font: 800 36px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #0f172a; letter-spacing: 1px; }
-    .subtitle { font: 600 16px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #dc2626; letter-spacing: 0.4px; }
-    .meta { font: 600 12px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #475569; }
-    .pill-text { font: 600 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #1e293b; }
-    .kpi-label { font: 600 10px 'JetBrains Mono', Consolas, monospace; fill: #64748b; letter-spacing: 0.8px; }
-    .kpi-val { font: 700 14px 'JetBrains Mono', Consolas, monospace; fill: #0284c7; }
-    .pulse { animation: pulseAnim 2.2s ease-in-out infinite; transform-origin: center; }
-    .dash { stroke-dasharray: 280; stroke-dashoffset: 280; animation: drawLine 2.4s ease-out forwards; }
-    @keyframes pulseAnim {
+    .eyebrow { font: 600 10.5px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #64748b; letter-spacing: 1.2px; }
+    .title { font: 800 34px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #0f172a; letter-spacing: 0.6px; }
+    .subtitle { font: 500 13.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #475569; }
+    .index-num { font: 700 11px 'JetBrains Mono', Consolas, monospace; fill: #ea580c; }
+    .index-txt { font: 600 11px 'JetBrains Mono', Consolas, monospace; fill: #475569; letter-spacing: 0.5px; }
+    .matrix-hdr { font: 600 10px 'JetBrains Mono', Consolas, monospace; fill: #64748b; letter-spacing: 0.9px; }
+    .day-lbl { font: 600 8.5px 'JetBrains Mono', Consolas, monospace; fill: #64748b; }
+    .legend { font: 500 10.5px 'JetBrains Mono', Consolas, monospace; fill: #475569; }
+    .pulse-dot { animation: pulseSlow 2.6s ease-in-out infinite; }
+    .pulse-cell { animation: cellGlow 3.2s ease-in-out infinite; }
+    @keyframes pulseSlow {
       0%, 100% { opacity: 1; }
       50% { opacity: 0.35; }
     }
-    @keyframes drawLine {
-      to { stroke-dashoffset: 0; }
+    @keyframes cellGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.68; }
     }
   </style>
 
-  <!-- Card Shell -->
-  <rect x="2" y="2" width="856" height="216" rx="16" fill="url(#bgGradLight)" stroke="#cbd5e1" stroke-width="1.5" />
-  <rect x="2" y="2" width="856" height="216" rx="16" fill="url(#gridLight)" opacity="0.6" />
-  <rect x="2" y="2" width="856" height="4" rx="2" fill="url(#accentLineLight)" />
+  <!-- Subtle Dot-Grid Field behind Left Header -->
+  <rect x="24" y="18" width="490" height="132" fill="url(#subtleDots-light)" opacity="0.65" />
 
-  <!-- Live Status Chip -->
-  <rect x="34" y="26" width="236" height="24" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
-  <circle cx="49" cy="38" r="4" fill="#059669" class="pulse" />
-  <text x="61" y="42" class="meta">BUILDING DATA-DRIVEN SOLUTIONS</text>
+  <!-- Minimalist 4-Corner Registration Ticks -->
+  <path d="M 8 22 L 8 8 L 22 8" fill="none" stroke="#d0d7de" stroke-width="1.2" />
+  <path d="M 838 8 L 852 8 L 852 22" fill="none" stroke="#d0d7de" stroke-width="1.2" />
+  <path d="M 8 178 L 8 192 L 22 192" fill="none" stroke="#d0d7de" stroke-width="1.2" />
+  <path d="M 838 192 L 852 192 L 852 178" fill="none" stroke="#d0d7de" stroke-width="1.2" />
 
-  <!-- Main Heading -->
-  <text x="34" y="92" class="title">VIVEK DHOTRE</text>
-  <text x="34" y="120" class="subtitle">Technology  •  Finance  •  Risk Analytics</text>
+  <!-- Top-Left Micro Eyebrow -->
+  <circle cx="32" cy="28" r="3" fill="#059669" class="pulse-dot" />
+  <text x="42" y="31.5" class="eyebrow">VIVEKXDD  //  2026  ·  TECH × FINANCE × RISK</text>
 
-  <!-- Pillar Pills -->
-  <g transform="translate(34, 144)">
-    <rect x="0" y="0" width="128" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" />
-    <text x="14" y="18" class="pill-text">Python / SQL / Java</text>
-
-    <rect x="138" y="0" width="134" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" />
-    <text x="152" y="18" class="pill-text">ML &amp; Risk Engines</text>
-
-    <rect x="282" y="0" width="154" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" />
-    <text x="296" y="18" class="pill-text">Google PM Certified</text>
+  <!-- Geometric VX Monogram -->
+  <g transform="translate(28, 54)">
+    <path d="M 2 2 L 15 32 L 28 2" fill="none" stroke="#0f172a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 18 14 L 34 32 M 34 14 L 18 32" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linecap="round" />
   </g>
 
-  <!-- Right-side Risk / Telemetry Card -->
-  <rect x="556" y="28" width="270" height="164" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
-  <text x="574" y="50" class="kpi-label">SIGNAL MATRIX // VIVEKXDD</text>
-  <line x1="574" y1="58" x2="808" y2="58" stroke="#e2e8f0" stroke-width="1" />
+  <!-- Name & Positioning -->
+  <text x="76" y="83" class="title">VIVEK DHOTRE</text>
+  <text x="28" y="114" class="subtitle">Building Data-Driven Solutions  ·  Technology, Finance &amp; Risk Analytics</text>
 
-  <!-- Sparkline Chart -->
-  <path d="M 576 128 L 610 118 L 642 122 L 675 96 L 708 103 L 742 78 L 774 84 L 806 66 L 806 142 L 576 142 Z" fill="url(#chartFillLight)" />
-  <path d="M 576 128 L 610 118 L 642 122 L 675 96 L 708 103 L 742 78 L 774 84 L 806 66" fill="none" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="dash" />
-  <circle cx="675" cy="96" r="3.5" fill="#F59E0B" />
-  <circle cx="742" cy="78" r="3.5" fill="#EE4C2C" />
-  <circle cx="806" cy="66" r="4" fill="#059669" class="pulse" />
+  <!-- Minimalist Project Index -->
+  <text x="28" y="140">
+    <tspan class="index-num">01</tspan><tspan class="index-txt"> OPS-TWIN</tspan>
+    <tspan class="eyebrow">   /   </tspan>
+    <tspan class="index-num">02</tspan><tspan class="index-txt"> GUARDIAN</tspan>
+    <tspan class="eyebrow">   /   </tspan>
+    <tspan class="index-num">03</tspan><tspan class="index-txt"> NEXUS</tspan>
+  </text>
 
-  <!-- Mini KPIs -->
-  <text x="574" y="162" class="kpi-label">CODE</text>
-  <text x="574" y="178" class="kpi-val">ML / API</text>
+  <!-- Subtle Hairline Divider with Center Node -->
+  <line x1="538" y1="24" x2="538" y2="146" stroke="#e5e7eb" stroke-width="1" />
+  <circle cx="538" cy="85" r="2.2" fill="#ea580c" />
 
-  <text x="664" y="162" class="kpi-label">NUMBERS</text>
-  <text x="664" y="178" class="kpi-val">KPI / FIN</text>
+  <!-- Right Side: Real Contribution Matrix (18 Weeks) -->
+  <text x="580" y="31.5" class="matrix-hdr">CADENCE · 18W</text>
+  <text x="828" y="31.5" text-anchor="end" class="matrix-hdr">34 ACTIVE DAYS</text>
+  <text x="571" y="67.5" text-anchor="end" class="day-lbl">M</text><text x="571" y="95.5" text-anchor="end" class="day-lbl">W</text><text x="571" y="123.5" text-anchor="end" class="day-lbl">F</text>
+  <rect x="580.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-11: level 0</title></rect><rect x="580.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-12: level 0</title></rect><rect x="580.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-13: level 0</title></rect><rect x="580.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-14: level 0</title></rect><rect x="580.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-15: level 0</title></rect><rect x="580.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-16: level 0</title></rect><rect x="580.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-17: level 0</title></rect><rect x="594.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-18: level 0</title></rect><rect x="594.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-19: level 0</title></rect><rect x="594.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-20: level 0</title></rect><rect x="594.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-21: level 0</title></rect><rect x="594.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-22: level 0</title></rect><rect x="594.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-23: level 0</title></rect><rect x="594.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-24: level 0</title></rect><rect x="608.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-25: level 0</title></rect><rect x="608.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-08-26: level 0</title></rect><rect x="608.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#40c463"><title>2026-08-27: level 2</title></rect><rect x="608.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#9be9a8"><title>2026-08-28: level 1</title></rect><rect x="608.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#9be9a8"><title>2026-08-29: level 1</title></rect><rect x="608.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#40c463"><title>2026-08-30: level 2</title></rect><rect x="608.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#9be9a8"><title>2026-08-31: level 1</title></rect><rect x="622.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#40c463"><title>2026-09-01: level 2</title></rect><rect x="622.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-02: level 0</title></rect><rect x="622.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-03: level 0</title></rect><rect x="622.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-04: level 0</title></rect><rect x="622.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#216e39" class="pulse-cell"><title>2026-09-05: level 4</title></rect><rect x="622.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#9be9a8"><title>2026-09-06: level 1</title></rect><rect x="622.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-07: level 0</title></rect><rect x="636.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-08: level 0</title></rect><rect x="636.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-09: level 0</title></rect><rect x="636.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-10: level 0</title></rect><rect x="636.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-11: level 0</title></rect><rect x="636.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#9be9a8"><title>2026-09-12: level 1</title></rect><rect x="636.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-13: level 0</title></rect><rect x="636.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#30a14e"><title>2026-09-14: level 3</title></rect><rect x="650.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-15: level 0</title></rect><rect x="650.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-16: level 0</title></rect><rect x="650.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-17: level 0</title></rect><rect x="650.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-18: level 0</title></rect><rect x="650.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-19: level 0</title></rect><rect x="650.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-20: level 0</title></rect><rect x="650.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-21: level 0</title></rect><rect x="664.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-22: level 0</title></rect><rect x="664.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-23: level 0</title></rect><rect x="664.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-24: level 0</title></rect><rect x="664.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-25: level 0</title></rect><rect x="664.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-26: level 0</title></rect><rect x="664.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-27: level 0</title></rect><rect x="664.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-28: level 0</title></rect><rect x="678.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-29: level 0</title></rect><rect x="678.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-09-30: level 0</title></rect><rect x="678.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-01: level 0</title></rect><rect x="678.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-02: level 0</title></rect><rect x="678.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-03: level 0</title></rect><rect x="678.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-04: level 0</title></rect><rect x="678.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-05: level 0</title></rect><rect x="692.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-06: level 0</title></rect><rect x="692.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-07: level 0</title></rect><rect x="692.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-08: level 0</title></rect><rect x="692.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-09: level 0</title></rect><rect x="692.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#9be9a8"><title>2026-10-10: level 1</title></rect><rect x="692.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-11: level 0</title></rect><rect x="692.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-12: level 0</title></rect><rect x="706.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-13: level 0</title></rect><rect x="706.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-14: level 0</title></rect><rect x="706.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-15: level 0</title></rect><rect x="706.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-16: level 0</title></rect><rect x="706.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-17: level 0</title></rect><rect x="706.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-18: level 0</title></rect><rect x="706.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-19: level 0</title></rect><rect x="720.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-20: level 0</title></rect><rect x="720.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-21: level 0</title></rect><rect x="720.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-22: level 0</title></rect><rect x="720.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-23: level 0</title></rect><rect x="720.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-24: level 0</title></rect><rect x="720.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#216e39" class="pulse-cell"><title>2026-10-25: level 4</title></rect><rect x="720.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#216e39" class="pulse-cell"><title>2026-10-26: level 4</title></rect><rect x="734.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-27: level 0</title></rect><rect x="734.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-28: level 0</title></rect><rect x="734.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-29: level 0</title></rect><rect x="734.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-30: level 0</title></rect><rect x="734.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-10-31: level 0</title></rect><rect x="734.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-01: level 0</title></rect><rect x="734.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-02: level 0</title></rect><rect x="748.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-03: level 0</title></rect><rect x="748.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-04: level 0</title></rect><rect x="748.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-05: level 0</title></rect><rect x="748.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-06: level 0</title></rect><rect x="748.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-07: level 0</title></rect><rect x="748.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-08: level 0</title></rect><rect x="748.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-09: level 0</title></rect><rect x="762.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-10: level 0</title></rect><rect x="762.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-11: level 0</title></rect><rect x="762.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-12: level 0</title></rect><rect x="762.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-13: level 0</title></rect><rect x="762.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-14: level 0</title></rect><rect x="762.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-15: level 0</title></rect><rect x="762.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-16: level 0</title></rect><rect x="776.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-17: level 0</title></rect><rect x="776.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-18: level 0</title></rect><rect x="776.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-19: level 0</title></rect><rect x="776.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-20: level 0</title></rect><rect x="776.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-21: level 0</title></rect><rect x="776.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-22: level 0</title></rect><rect x="776.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-23: level 0</title></rect><rect x="790.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-24: level 0</title></rect><rect x="790.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-25: level 0</title></rect><rect x="790.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-26: level 0</title></rect><rect x="790.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-27: level 0</title></rect><rect x="790.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-28: level 0</title></rect><rect x="790.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-29: level 0</title></rect><rect x="790.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-11-30: level 0</title></rect><rect x="804.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-12-01: level 0</title></rect><rect x="804.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-12-02: level 0</title></rect><rect x="804.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-12-03: level 0</title></rect><rect x="804.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-12-04: level 0</title></rect><rect x="804.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-12-05: level 0</title></rect><rect x="804.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#30a14e"><title>2026-12-06: level 3</title></rect><rect x="804.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#216e39" class="pulse-cell"><title>2026-12-07: level 4</title></rect><rect x="818.0" y="46.0" width="10.0" height="10.0" rx="2.2" fill="#40c463"><title>2026-12-08: level 2</title></rect><rect x="818.0" y="60.0" width="10.0" height="10.0" rx="2.2" fill="#9be9a8"><title>2026-12-09: level 1</title></rect><rect x="818.0" y="74.0" width="10.0" height="10.0" rx="2.2" fill="#9be9a8"><title>2026-12-10: level 1</title></rect><rect x="818.0" y="88.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-12-11: level 0</title></rect><rect x="818.0" y="102.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-12-12: level 0</title></rect><rect x="818.0" y="116.0" width="10.0" height="10.0" rx="2.2" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"><title>2026-12-13: level 0</title></rect><rect x="818.0" y="130.0" width="10.0" height="10.0" rx="2.2" fill="#9be9a8"><title>2026-12-14: level 1</title></rect>
 
-  <text x="756" y="162" class="kpi-label">EXECUTION</text>
-  <text x="756" y="178" class="kpi-val">RISK OPS</text>
+  <!-- Bottom Real Language Spectrum Hairline -->
+  <rect x="28.0" y="162.0" width="504.2" height="3.0" rx="1.5" fill="#3178C6" /><rect x="532.2" y="162.0" width="150.0" height="3.0" rx="1.5" fill="#3572A5" /><rect x="682.2" y="162.0" width="93.7" height="3.0" rx="1.5" fill="#E34C26" /><rect x="775.9" y="162.0" width="28.2" height="3.0" rx="1.5" fill="#F1E05A" /><rect x="804.2" y="162.0" width="14.0" height="3.0" rx="1.5" fill="#563D7C" /><rect x="818.2" y="162.0" width="13.8" height="3.0" rx="1.5" fill="#8b949e" />
+  <circle cx="31.0" cy="178.5" r="3" fill="#3178C6" /><text x="39.0" y="182" class="legend">TypeScript 63%</text><circle cx="159.2" cy="178.5" r="3" fill="#3572A5" /><text x="167.2" y="182" class="legend">Python 19%</text><circle cx="260.2" cy="178.5" r="3" fill="#E34C26" /><text x="268.2" y="182" class="legend">HTML 12%</text><circle cx="347.6" cy="178.5" r="3" fill="#F1E05A" /><text x="355.6" y="182" class="legend">JavaScript 4%</text>
+  <text x="832" y="182" text-anchor="end" class="matrix-hdr">GOOGLE PM CERTIFIED</text>
 </svg>

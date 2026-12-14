@@ -197,7 +197,7 @@ Core Loop    : Write the Code -> Read the Numbers -> Quantify Business & Risk Im
 </p>
 
 <!-- GUESTBOOK:START -->
-| Visitor | Note | Date |
-| :--- | :--- | :---: |
-| [@VIVEKXDD](https://github.com/VIVEKXDD) | Welcome to my revamped profile — feel free to sign the guestbook! | 2026-12-14 |
+| Visitor | Note |
+| :--- | :--- | 
+| [@VIVEKXDD](https://github.com/VIVEKXDD) | Welcome to my profile — feel free to sign the guestbook! | 
 <!-- GUESTBOOK:END -->
